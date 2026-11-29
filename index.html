@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern productivity dashboard to organize and manage your daily tasks.">
+
+    <title>TaskFlow - Productivity Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <p class="nav-heading">MENU</p>
+
+                <button class="nav-item active" data-filter="all">
+                    <span>▦</span>
+                    All Tasks
+                </button>
+
+                <button class="nav-item" data-filter="active">
+                    <span>◷</span>
+                    Active
+                </button>
+
+                <button class="nav-item" data-filter="completed">
+                    <span>✓</span>
+                    Completed
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Stay focused. Get things done.</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="topbar">
+                <div>
+                    <p class="welcome-text">YOUR PRODUCTIVITY SPACE</p>
+                    <h1>My Tasks</h1>
+                </div>
+
+                <div class="user-profile">
+                    <div class="avatar">J</div>
+                    <span>My Workspace</span>
+                </div>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="total-count">0</h2>
+                    <span>All your tasks</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completed-count">0</h2>
+                    <span>Successfully finished</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pending-count">0</h2>
+                    <span>Waiting for you</span>
+                </div>
+
+            </section>
+
+            <!-- Add Task -->
+            <section class="task-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Manage Tasks</h2>
+                        <p>Organize your day and stay productive.</p>
+                    </div>
+                </div>
+
+                <form id="task-form" class="task-form">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What needs to be done?"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="add-task-btn">
+                        + Add Task
+                    </button>
+                </form>
+
+                <!-- Task Filters -->
+                <div class="task-toolbar">
+                    <h3>My List</h3>
+
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">
+                            All
+                        </button>
+
+                        <button class="filter-btn" data-filter="active">
+                            Active
+                        </button>
+
+                        <button class="filter-btn" data-filter="completed">
+                            Completed
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Task List -->
+                <div id="task-list" class="task-list">
+                    <!-- Tasks will be rendered here using JavaScript -->
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
